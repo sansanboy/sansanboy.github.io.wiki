@@ -1,4 +1,5 @@
-`yii::import ( 'ext.Http' );
+```php
+yii::import ( 'ext.Http' );
 		$ihttp = new Http ();
 		$content = $ihttp->http_post ( $url, $dat );
 		return $this->result ( $content );
@@ -29,4 +30,5 @@ if (is_array ( $content )) {
 				$this->error = $content;
 			}
 			return false;
-		}`
+		}
+```
